@@ -1,0 +1,59 @@
+baseURL: https://sourcegateway.dev/
+languageCode: en-us
+title: Source Gateway
+enableRobotsTXT: true
+
+module:
+  imports:
+    - path: github.com/imfing/hextra
+  mounts:
+    - source: content
+      target: content
+    - source: ../sourcegateway/docs
+      target: content/docs
+
+params:
+  description: Source Gateway is a pull-through cache and forward proxy for Git and object storage on Kubernetes
+  externalLinkDecoration: true
+  search:
+    enable: true
+    type: flexsearch
+  analytics:
+    umami:
+      serverURL: "https://cloud.umami.is"
+      websiteID: "4e434f31-053d-4b2a-8a33-4304e70f3b1c"
+      scriptName: "script.js"
+  navbar:
+    displayLogo: false
+  customCSS:
+    - css/custom.css
+  footer:
+    displayPoweredBy: false
+
+menu:
+  main:
+    - name: Search
+      weight: 1
+      params:
+        type: search
+    - name: Community Forum
+      url: https://forum.podplane.dev
+      weight: 5
+      params:
+        icon: chat
+        external: true
+    - name: GitHub
+      url: https://github.com/sourcegateway/sourcegateway
+      weight: 10
+      params:
+        icon: github
+        external: true
+  sidebar:
+    - name: GitHub
+      url: https://github.com/sourcegateway/sourcegateway
+      weight: 1
+
+outputs:
+  home: [html, llms, markdown]
+  page: [html, markdown]
+  section: [html, markdown]

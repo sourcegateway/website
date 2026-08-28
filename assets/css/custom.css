@@ -1,0 +1,17 @@
+:root {
+  --primary-hue: 198deg;
+  --primary-saturation: 88%;
+}
+
+.dark {
+  --primary-hue: 186deg;
+  --primary-saturation: 78%;
+}
+
+.content a {
+  text-decoration: none;
+}
+
+.content a:hover {
+  text-decoration: underline;
+}
